@@ -1,1 +1,1 @@
-Welcome to the NaDGenLib wiki!
+欢迎来到 NaDGenLib 的 Wiki 页面！
